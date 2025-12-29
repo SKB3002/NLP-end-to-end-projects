@@ -19,7 +19,7 @@ NLTK | SpaCy | Docker | FastAPI | AWS | Scikit-Learn | Gensim | HuggingFace
 ## 2. News Article Classification
 
 - Developed a **multi-class news classification** system across **10+** categories (Business, Politics, Sports, Entertainment, etc.) using **TF-IDF and classical ML models** on large-scale text data.
-- Improved classification performance by **~10–15% F1-score** through systematic model comparison, selecting** SVM + TF-IDF** as the best-performing approach.
+- Improved classification performance by **~10–15% F1-score** through systematic model comparison, selecting **SVM + TF-IDF** as the best-performing approach.
 - Extracted and visualized **category-specific keyword drivers**, demonstrating **model interpretability** and deployed the solution as a Docker-based **FastAPI API** on **AWS EC2** (Free Tier).
 
 ---
